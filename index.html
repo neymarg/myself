@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeymarG | 高欣悦的个人主页</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 自定义时间线的左侧竖线 */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 15px; /* 调整竖线位置 */
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #e5e7eb; /* Tailwind的gray-200 */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- 首屏名片 -->
+    <header class="max-w-4xl mx-auto pt-20 px-6 text-center">
+        <!-- 如果你有头像，可以在这里替换图片链接 -->
+        <img src="touxiang.jpg" alt="touxiang" class="w-32 h-32 mx-auto rounded-full shadow-lg mb-6">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">高欣悦 <span class="text-blue-600">NeymarG</span></h1>
+        <p class="text-xl text-gray-600 italic">"一位永远追求真理，永远追随自由的00后男孩。"</p>
+    </header>
+
+
+    <!-- 关于我 -->
+    <section class="max-w-3xl mx-auto mt-16 px-6">
+        <div class="bg-white rounded-2xl shadow-sm p-8">
+            <h2 class="text-2xl font-bold mb-6 border-b pb-2">👋 关于我 (About)</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed">
+                <p><strong>📍 坐标：</strong>来自中国不南不北的河南信阳，定居上海。</p>
+                <p><strong>💻 技能：</strong>各种网络技术，会建站，会搭建跨境网络，部署公司服务器等。</p>
+                <p><strong>🎮 爱好：</strong>电子竞技（英雄联盟、瓦洛兰特）、唱歌、乒乓球、足球、电子产品。</p>
+                <p><strong>✈️ 偏爱：</strong>最喜欢的国家是巴西 🇧🇷（因为内马尔） 和 泰国 🇹🇭（因为美食）。</p>
+                <p><strong>🕊️ 价值观：</strong>希望世界和平，希望全球免签，祝福世界人民大团圆。</p>
+            </div>
+
+            <!-- 联系方式 -->
+            <div class="mt-8 pt-6 border-t flex flex-wrap gap-4">
+    
+    <a href="#" class="flex flex-col items-center justify-center px-6 py-2.5 bg-green-500 text-white rounded-2xl hover:bg-green-600 transition shadow-sm">
+        <span class="font-bold text-base tracking-wide leading-tight">WeChat / +86 Phone</span>
+        <span class="font-mono text-base mt-1 leading-tight">+86 17717605965</span>
+    </a>
+
+    <a href="#" class="flex flex-col items-center justify-center px-6 py-2.5 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-2xl hover:opacity-90 transition shadow-sm">
+        <span class="font-bold text-base tracking-wide leading-tight">Instagram</span>
+        <span class="font-mono text-base mt-1 leading-tight">@neymar.0524</span>
+    </a>
+
+    <a href="#" class="flex flex-col items-center justify-center px-6 py-2.5 bg-green-400 text-white rounded-2xl hover:bg-green-500 transition shadow-sm">
+        <span class="font-bold text-base tracking-wide leading-tight">LINE</span>
+        <span class="font-mono text-base mt-1 leading-tight">neymarg0524</span>
+    </a>
+
+</div>
+    </section>
+
+    <!-- 时间线图册 -->
+    <section class="max-w-3xl mx-auto mt-16 px-6 mb-20">
+        <h2 class="text-2xl font-bold mb-8 text-center">📸 生活轨迹 (Life Timeline)</h2>
+        
+        <div class="relative timeline-line pl-10">
+            <!-- 时间节点 1 -->
+            <div class="relative mb-10">
+                <div class="absolute -left-10 mt-1.5 w-4 h-4 bg-blue-500 rounded-full border-4 border-white shadow"></div>
+    
+                 <div class="bg-white rounded-xl shadow-sm p-5">
+                    <span class="text-sm font-bold text-blue-500 mb-1 block">2025年10月</span>
+                    <h3 class="text-lg font-bold mb-2">重返泰国</h3>
+                    <p class="text-gray-600 mb-4">带姐姐开启新的世界</p>
+        
+                     <div class="grid grid-cols-3 gap-3 mt-4">
+                       <img src="simiao.jpg" data-zoom-src="simiao_big.jpg" alt="照片1" class="zoomable cursor-zoom-in rounded-lg w-full h-32 object-cover shadow-sm hover:opacity-90 transition">
+            
+                       <img src="pattaya.jpg" data-zoom-src="pattaya_big.jpg" alt="照片2" class="zoomable cursor-zoom-in rounded-lg w-full h-32 object-cover shadow-sm hover:opacity-90 transition">
+            
+                       <img src="yezishu.jpg" data-zoom-src="yezishu_big.jpg" alt="照片3" class="zoomable cursor-zoom-in rounded-lg w-full h-32 object-cover shadow-sm hover:opacity-90 transition">
+                     </div>
+                </div>
+            </div>
+
+            <!-- 时间节点 2 -->
+            <div class="relative mb-10">
+                <div class="absolute -left-10 mt-1.5 w-4 h-4 bg-blue-500 rounded-full border-4 border-white shadow"></div>
+    
+                 <div class="bg-white rounded-xl shadow-sm p-5">
+                    <span class="text-sm font-bold text-blue-500 mb-1 block">2025年3月</span>
+                    <h3 class="text-lg font-bold mb-2">韩国大田赴约</h3>
+                    <p class="text-gray-600 mb-4">体验韩国人的周末生活</p>
+        
+                     <div class="grid grid-cols-3 gap-3 mt-4">
+                       <img src="jiedao.jpg" data-zoom-src="jiedao.jpg" alt="照片1" class="zoomable cursor-zoom-in rounded-lg w-full h-32 object-cover shadow-sm hover:opacity-90 transition">
+            
+                       <img src="xiaogou.jpg" data-zoom-src="xiaogou.jpg" alt="照片2" class="zoomable cursor-zoom-in rounded-lg w-full h-32 object-cover shadow-sm hover:opacity-90 transition">
+            
+                       <img src="ditiezhan.jpg" data-zoom-src="ditiezhan.jpg" alt="照片3" class="zoomable cursor-zoom-in rounded-lg w-full h-32 object-cover shadow-sm hover:opacity-90 transition">
+                     </div>
+                </div>
+            </div>
+            
+            <!-- 时间节点 3 -->
+            <div class="relative mb-10">
+                <div class="absolute -left-10 mt-1.5 w-4 h-4 bg-blue-500 rounded-full border-4 border-white shadow"></div>
+    
+                 <div class="bg-white rounded-xl shadow-sm p-5">
+                    <span class="text-sm font-bold text-blue-500 mb-1 block">2024年7月</span>
+                    <h3 class="text-lg font-bold mb-2">芭提雅的生日旅行</h3>
+                    <p class="text-gray-600 mb-4">和小伙伴一起度过了一个海上生日+看绝美日落</p>
+        
+                     <div class="grid grid-cols-3 gap-3 mt-4">
+                       <img src="huoshaoyun.jpg" data-zoom-src="huoshaoyun_big.jpg" alt="照片1" class="zoomable cursor-zoom-in rounded-lg w-full h-32 object-cover shadow-sm hover:opacity-90 transition">
+            
+                       <img src="yejing.jpg" data-zoom-src="yejing_big.jpg" alt="照片2" class="zoomable cursor-zoom-in rounded-lg w-full h-32 object-cover shadow-sm hover:opacity-90 transition">
+            
+                       <img src="dahai.jpg" data-zoom-src="dahai.jpg" alt="照片3" class="zoomable cursor-zoom-in rounded-lg w-full h-32 object-cover shadow-sm hover:opacity-90 transition">
+                     </div>
+                </div>
+            </div>
+    </section>
+<script src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            mediumZoom('.zoomable', {
+                margin: 24, 
+                background: 'rgba(0, 0, 0, 0.85)' // 半透明黑色背景
+            });
+        });
+    </script>
+</body>
+</html>
